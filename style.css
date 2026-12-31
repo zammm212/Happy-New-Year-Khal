@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--paper:#f4f3eb;--sage:#dce5d8;--green:#536b5b;--deep:#293d34;--ink:#34463b}
+*{box-sizing:border-box;margin:0;padding:0}html,body{width:100%;height:100%;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);background:radial-gradient(circle at 12% 18%,#fffdf4,transparent 30%),radial-gradient(circle at 88% 80%,#d2dfd0,transparent 34%),linear-gradient(135deg,#e9eee5,#dce6db)}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+.dec{position:fixed;color:#91a58e;opacity:.5;pointer-events:none}.d1{left:7%;top:12%;font-size:38px}.d2{right:9%;top:18%;font-size:48px}
+main{position:relative;width:100%;height:100%}.screen{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transform:translateY(18px);transition:.5s}
+.screen.active{opacity:1;visibility:visible;transform:none}
+.intro,.letter{background:rgba(249,249,242,.9);border:1px solid white;box-shadow:0 25px 70px #536b5b20;position:relative}
+.intro{width:min(520px,100%);min-height:min(650px,calc(100dvh - 40px));padding:clamp(28px,6vw,54px);display:flex;flex-direction:column;align-items:center;text-align:center}
+.intro:after,.letter:after{content:"";position:absolute;inset:9px;border:1px solid #cbd6c8;pointer-events:none}
+.top{width:100%;display:flex;justify-content:space-between;color:#78877b;font-size:9px;letter-spacing:.18em}
+.flower{font-size:40px;color:#78917b;margin:48px 0 20px}.eyebrow{font-size:10px;letter-spacing:.22em;color:#78877b;font-weight:600}
+h1{font:600 clamp(55px,10vw,84px)/.98 'Playfair Display',serif;letter-spacing:-.05em;color:var(--deep);margin-top:16px}h1 i{color:#819780;font-weight:500}
+.line{width:52px;height:1px;background:#a9bba6;margin:25px auto}.sub{color:#718074;line-height:1.8;font-size:13px}
+.open{margin-top:32px;padding:13px 22px;border:1px solid #718a73;border-radius:3px;color:#f7f5ed;background:#536b5b;font-size:12px;letter-spacing:.04em}.open span{margin-left:15px}
+small{margin-top:auto;padding-top:28px;color:#9aa697;font:italic 13px 'Playfair Display',serif}
+.letter{width:min(760px,100%);height:min(720px,calc(100dvh - 40px));padding:clamp(24px,5vw,48px);display:flex;flex-direction:column}
+.letter header{display:flex;justify-content:space-between;color:#849184;font-size:9px;letter-spacing:.18em;position:relative;z-index:1}
+.letter label{margin-top:38px;color:#849b83;font:italic 15px 'Playfair Display',serif;position:relative;z-index:1}
+h2{font:600 clamp(30px,5vw,43px) 'Playfair Display',serif;color:var(--deep);margin:12px 0 24px}
+.message{min-height:0;overflow-y:auto;white-space:pre-line;color:#4c5b50;font-size:clamp(14px,1.8vw,16px);line-height:2;padding:0 14px 12px 0;position:relative;z-index:1;scrollbar-width:thin;scrollbar-color:#a9bba6 transparent}
+.message::-webkit-scrollbar{width:5px}.message::-webkit-scrollbar-thumb{background:#a9bba6;border-radius:8px}
+footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #dce3d8;padding-top:15px;margin-top:12px;position:relative;z-index:1}
+.back,.next{background:transparent;border:0;padding:10px 0;color:#536b5b;font-size:12px}.next{font-weight:600}
+.ending{justify-content:center}.ending .flower{margin:10px 0 28px}.ending small{margin-top:35px}
+.music{position:fixed;right:18px;bottom:18px;z-index:5;display:flex;align-items:center;gap:9px;padding:6px 13px 6px 6px;background:#f7f7efed;border:1px solid #cbd6c8;border-radius:30px;color:#536b5b;font-size:10px}
+.music[hidden]{display:none}.music button{width:30px;height:30px;border:0;border-radius:50%;color:white;background:#536b5b;font-size:15px}
+@media(max-width:600px){.screen{padding:13px}.intro{min-height:calc(100dvh - 26px);padding:34px 27px}.letter{height:calc(100dvh - 26px);padding:24px 22px 18px}.letter label{margin-top:25px}h2{margin-bottom:17px}.message{font-size:14px;line-height:1.9}}
