@@ -27,3 +27,14 @@ footer{display:flex;justify-content:space-between;align-items:center;border-top:
 .music{position:fixed;right:18px;bottom:18px;z-index:5;display:flex;align-items:center;gap:9px;padding:6px 13px 6px 6px;background:#f7f7efed;border:1px solid #cbd6c8;border-radius:30px;color:#536b5b;font-size:10px}
 .music[hidden]{display:none}.music button{width:30px;height:30px;border:0;border-radius:50%;color:white;background:#536b5b;font-size:15px}
 @media(max-width:600px){.screen{padding:13px}.intro{min-height:calc(100dvh - 26px);padding:34px 27px}.letter{height:calc(100dvh - 26px);padding:24px 22px 18px}.letter label{margin-top:25px}h2{margin-bottom:17px}.message{font-size:14px;line-height:1.9}}
+
+
+/* Final question page */
+.proposal-card{width:min(560px,100%);min-height:min(610px,calc(100dvh - 44px));padding:clamp(30px,6vw,56px);background:rgba(249,249,242,.94);border:1px solid #fff;box-shadow:0 25px 70px #536b5b20;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.proposal-card:after{content:"";position:absolute;inset:9px;border:1px solid #cbd6c8;pointer-events:none}
+.proposal-flower{color:#78917b;font-size:36px;margin:24px 0 16px}.proposal-kicker{color:#879486;font-size:10px;letter-spacing:.17em;text-transform:uppercase}
+.proposal-card h2{margin:20px 0 12px;font:600 clamp(34px,6vw,52px)/1.22 'Playfair Display',serif;color:var(--deep)}.proposal-card h2 i{color:#819780;font-weight:500}
+.proposal-note{color:#78877b;font-size:13px}.answer-area{position:relative;z-index:2;display:flex;justify-content:center;align-items:center;gap:18px;width:100%;min-height:135px;margin-top:20px}
+.yes-btn,.no-btn{min-width:112px;padding:13px 22px;border:0;border-radius:4px;font:600 13px 'DM Sans',sans-serif}.yes-btn{color:#fff;background:#536b5b}.yes-btn:hover{background:#354b3c;transform:translateY(-2px)}.no-btn{color:#536b5b;background:#e2e9df;border:1px solid #b9c8b7;position:absolute;left:calc(50% + 70px);top:42px;transition:left .13s,top .13s}
+.tiny-hint{color:#9aa697;font-size:10px;margin-top:10px}
+@media(max-width:600px){.proposal-card{min-height:calc(100dvh - 26px);padding:30px 22px}}
