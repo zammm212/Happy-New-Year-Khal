@@ -7,8 +7,8 @@ function update(){document.getElementById('musicBtn').textContent=audio.paused?'
 document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&page>0&&page<4)next();if(e.key==='ArrowLeft'&&page>0&&page<4)prev()});
 
 function answerYes(){
-  const message=encodeURIComponent("Haii Kenzie, aku mau jadi HTS kamu ♡");
-  window.location.href="https://wa.me/?text="+message;
+  const message=encodeURIComponent("Haii Kenzie, aku mau jadi HTS kamu ");
+  window.location.href="https://wa.me/6281388077508?text="+message;
 }
 function runNo(){
   const btn=document.getElementById('noBtn');
